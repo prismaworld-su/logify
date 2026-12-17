@@ -27,7 +27,7 @@ repositories {
     }
 }
 
-val velocityVersion = "4.3.1"
+val velocityVersion = "4.4.0"
 val limboApiVersion = "1.2.0"
 
 dependencies {
