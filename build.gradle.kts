@@ -4,7 +4,7 @@ import org.jetbrains.gradle.ext.taskTriggers
 plugins {
     id("java-library")
     id("com.gradleup.shadow") version "9.6.1"
-    id("xyz.jpenilla.run-velocity") version "3.1.0"
+    id("xyz.jpenilla.run-velocity") version "3.2.0"
     id("eclipse")
     id("org.jetbrains.gradle.plugin.idea-ext") version "1.4.1"
 }
@@ -27,7 +27,7 @@ repositories {
     }
 }
 
-val velocityVersion = "4.3.1"
+val velocityVersion = "4.4.1"
 val limboApiVersion = "1.2.0"
 
 dependencies {
@@ -36,7 +36,7 @@ dependencies {
     compileOnly("net.elytrium:limboapi:$limboApiVersion")
 
     // Discord-бот. Голосовые зависимости не нужны, slf4j предоставляет Velocity.
-    implementation("net.dv8tion:JDA:6.7.0") {
+    implementation("net.dv8tion:JDA:6.8.0") {
         exclude(module = "opus-java")
         exclude(module = "tink")
         exclude(group = "org.jetbrains", module = "annotations")
